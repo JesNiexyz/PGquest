@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://db8l1ma240srq"]
+
+[ext_resource type="Script" uid="uid://bsxw2sr1mfqkb" path="res://pushable_rock.gd" id="1_j3rrs"]
+[ext_resource type="Texture2D" uid="uid://nolh620o3gpe" path="res://assests/3 Objects/Stones/rock_32_2.png" id="2_j3rrs"]
+
+[node name="Rock" type="Node2D" groups=["pushable"]]
+script = ExtResource("1_j3rrs")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_j3rrs")

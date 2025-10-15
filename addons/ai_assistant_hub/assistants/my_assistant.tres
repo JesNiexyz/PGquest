@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="AIAssistantResource" load_steps=3 format=3 uid="uid://cuq6esx5063ep"]
+
+[ext_resource type="Script" uid="uid://cwp3df0ffh8j0" path="res://addons/ai_assistant_hub/quick_prompts/ai_quick_prompt_resource.gd" id="1_tsdrn"]
+[ext_resource type="Script" uid="uid://poffysvgbnv3" path="res://addons/ai_assistant_hub/assistants/ai_assistant_resource.gd" id="2_k8w65"]
+
+[resource]
+script = ExtResource("2_k8w65")
+ai_model = "Ollama"
+ai_description = "Your goal is to help me understand the fundementals of Godot as I continue to learn the engine to make something cool. You always respond to my prompts with potential questions and always finds solutions to problems, You make your analysis easy to read yet thorough with analysis"
+metadata/_custom_type_script = "uid://poffysvgbnv3"
